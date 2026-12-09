@@ -1,0 +1,212 @@
+/* Responsive - Zapatería Piel Suave */
+
+@media (max-width: 1024px) {
+    .hero-grid {
+        gap: 40px;
+    }
+
+    .quick-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .categories-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-grid {
+        grid-template-columns: 1.4fr 1fr 1fr;
+        gap: 32px;
+    }
+}
+
+@media (max-width: 900px) {
+    .section {
+        padding: 68px 0;
+    }
+
+    .hero {
+        padding: 56px 0 64px;
+    }
+
+    .hero-grid,
+    .about-grid,
+    .contact-grid,
+    .promo-card,
+    .map-card {
+        grid-template-columns: 1fr;
+    }
+
+    .hero-grid,
+    .about-grid,
+    .contact-grid {
+        gap: 36px;
+    }
+
+    .promo-media {
+        min-height: 220px;
+    }
+
+    .map-visual {
+        min-height: 240px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-brand {
+        grid-column: 1 / -1;
+    }
+}
+
+@media (max-width: 768px) {
+    :root {
+        --header-h: 68px;
+    }
+
+    .container {
+        padding: 0 18px;
+    }
+
+    .menu-toggle {
+        display: inline-flex;
+    }
+
+    .main-nav {
+        position: fixed;
+        top: var(--header-h);
+        right: 0;
+        left: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        height: calc(100vh - var(--header-h));
+        padding: 20px 24px 40px;
+        overflow-y: auto;
+        background: #fff;
+        box-shadow: 0 20px 40px rgba(90, 45, 12, 0.15);
+        opacity: 0;
+        visibility: hidden;
+        pointer-events: none;
+        transform: translateY(-12px);
+        transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s ease;
+    }
+
+    .main-nav.active {
+        opacity: 1;
+        visibility: visible;
+        pointer-events: auto;
+        transform: translateY(0);
+    }
+
+    .main-nav a:not(.nav-cta) {
+        padding: 16px 0;
+        border-bottom: 1px solid var(--border-color);
+        font-size: 1rem;
+    }
+
+    .main-nav a:not(.nav-cta)::after {
+        display: none;
+    }
+
+    .nav-cta {
+        margin-top: 20px;
+        padding: 14px 20px;
+    }
+
+    .brand-logo {
+        width: 40px;
+        height: 40px;
+    }
+
+    .business-name {
+        font-size: 0.95rem;
+    }
+
+    .hero h1 {
+        font-size: 2.35rem;
+    }
+
+    .hero-actions .button {
+        width: 100%;
+    }
+
+    .section-heading {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .section-heading.centered {
+        align-items: center;
+    }
+
+    .products-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .quick-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .promo-content {
+        padding: 28px;
+    }
+
+    .contact-form {
+        padding: 26px;
+    }
+
+    .map-info {
+        padding: 28px;
+    }
+
+    .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 32px;
+    }
+
+    .map-section {
+        padding-bottom: 68px;
+    }
+}
+
+@media (max-width: 520px) {
+    .categories-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1 {
+        font-size: 2.05rem;
+    }
+
+    .section {
+        padding: 56px 0;
+    }
+
+    .button {
+        padding: 13px 22px;
+    }
+
+    .product-footer {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .btn-buy-ws {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+    }
+}

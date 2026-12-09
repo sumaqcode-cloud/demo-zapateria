@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Zapatería Piel Suave: calidad y confort para tus pies. Zapatillas, calzado formal e infantil en Arequipa.">
+    <meta name="theme-color" content="#8b4513">
+    <title>Zapatería Piel Suave | Calzado de calidad</title>
+
+    <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+    <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+    <header class="site-header" id="inicio">
+        <div class="container nav-wrap">
+            <a class="brand" href="#inicio" aria-label="Inicio Zapatería Piel Suave">
+                <img src="assets/logo/favicon.svg" alt="" class="brand-logo" width="44" height="44">
+                <div class="brand-text">
+                    <span class="business-name" data-config="businessName">Zapatería Piel Suave</span>
+                    <small class="tagline" data-config="tagline">Calidad y confort para tus pies.</small>
+                </div>
+            </a>
+
+            <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Abrir menú">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="main-nav" id="main-nav" aria-label="Navegación principal">
+                <a href="#inicio">Inicio</a>
+                <a href="#productos">Productos</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#contacto">Consulta</a>
+                <a class="nav-cta" data-whatsapp="order" href="#">Consultar talla</a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="contenido">
+        <section class="hero">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <p class="eyebrow">Calzado para cada paso</p>
+                    <h1>Encuentra el calzado perfecto para <em>tu estilo.</em></h1>
+                    <p class="hero-copy">Zapatillas, calzado formal e infantil. En nuestra zapatería encontrarás calidad, confort y los mejores precios para toda la familia.</p>
+                    <div class="hero-actions">
+                        <a href="#productos" class="button button-primary">Ver productos</a>
+                        <a href="#" class="button button-outline" data-whatsapp="general">Consulta rápida</a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <img src="assets/images/hero/hero.jpg" alt="Colección de zapatillas en exhibición en Zapatería Piel Suave"
+                         width="1600" height="1067" data-image="heroImage" data-image-alt="heroImageAlt">
+                </div>
+            </div>
+        </section>
+
+        <section class="quick-info" aria-label="Información rápida">
+            <div class="container quick-grid">
+                <div class="info-item">
+                    <span class="info-icon" aria-hidden="true">👟</span>
+                    <div><small>Variedad</small><strong>Más de 50 modelos</strong></div>
+                </div>
+                <div class="info-item">
+                    <span class="info-icon" aria-hidden="true">🕒</span>
+                    <div><small>Horario</small><strong data-config="scheduleSummary">Lun - Sáb: 9 AM - 8 PM</strong></div>
+                </div>
+                <a href="tel:+51945625991" class="info-item" data-phone-link>
+                    <span class="info-icon" aria-hidden="true">📞</span>
+                    <div><small>Llámanos</small><strong data-config="phoneDisplay">+51 945 625 991</strong></div>
+                </a>
+                <div class="info-item">
+                    <span class="info-icon" aria-hidden="true">📍</span>
+                    <div><small>Ubicación</small><strong data-config="address">Av. Ejército 101</strong></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section categories-section">
+            <div class="container">
+                <div class="section-heading centered">
+                    <p class="eyebrow">Nuestras categorías</p>
+                    <h2>Tipos de <em>calzado</em></h2>
+                </div>
+                <div class="categories-grid" id="categories-list"></div>
+            </div>
+        </section>
+
+        <section class="section section-alt products-section" id="productos">
+            <div class="container">
+                <div class="section-heading">
+                    <div class="heading-content">
+                        <p class="eyebrow">Destacados</p>
+                        <h2>Nuestro <em>catálogo</em></h2>
+                    </div>
+                    <div class="filter-controls" role="group" aria-label="Filtrar productos por categoría">
+                        <button type="button" class="filter-btn active" data-filter="all">Todos</button>
+                    </div>
+                </div>
+                <div class="products-grid" id="products-list"></div>
+            </div>
+        </section>
+
+        <section class="section promos-section" aria-label="Promociones">
+            <div class="container">
+                <div class="promos-grid" id="promos-list"></div>
+            </div>
+        </section>
+
+        <section class="section section-alt about-section" id="nosotros">
+            <div class="container about-grid">
+                <div class="about-image">
+                    <img src="assets/images/about/taller.jpg" alt="Artesano trabajando el cuero en el taller de Zapatería Piel Suave"
+                         width="1200" height="800" loading="lazy" data-image="aboutImage" data-image-alt="aboutImageAlt">
+                </div>
+                <div class="about-content">
+                    <p class="eyebrow">Nuestra historia</p>
+                    <h2>Compromiso y <em>calidad.</em></h2>
+                    <p data-config="aboutText">Zapatería Piel Suave ha calzado a generaciones de familias...</p>
+                    <ul class="check-list">
+                        <li>Atención personalizada y experta.</li>
+                        <li>Variedad de tallas para toda la familia.</li>
+                        <li>Asesoría de talla y modelo.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="contacto">
+            <div class="container contact-grid">
+                <div class="contact-info">
+                    <div class="section-heading">
+                        <p class="eyebrow">Consulta de talla</p>
+                        <h2>¿Cuál es tu talla <em>ideal?</em></h2>
+                    </div>
+                    <p>Déjanos tus datos y el tipo de calzado que buscas. Te asesoraremos para encontrar el calzado perfecto vía WhatsApp.</p>
+                    <div class="contact-methods">
+                        <div class="method-item">
+                            <span aria-hidden="true">📍</span>
+                            <p data-config="address">Av. Ejército 101, Arequipa</p>
+                        </div>
+                        <div class="method-item">
+                            <span aria-hidden="true">📞</span>
+                            <p><a href="tel:+51945625991" data-config="phoneDisplay" data-phone-link>+51 945 625 991</a></p>
+                        </div>
+                        <div class="method-item">
+                            <span aria-hidden="true">✉️</span>
+                            <p><a href="mailto:atencion@pelsueve.pe" data-config="email">atencion@pelsueve.pe</a></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form-wrap">
+                    <form id="contact-form" class="contact-form" novalidate>
+                        <div class="form-group">
+                            <label for="contact-name">Nombre completo</label>
+                            <input id="contact-name" type="text" name="name" autocomplete="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-service">Tipo de calzado</label>
+                            <input id="contact-service" type="text" name="service" placeholder="Ej.: Zapatillas, zapato formal" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="contact-message">Talla / comentarios</label>
+                            <textarea id="contact-message" name="message" rows="4" required></textarea>
+                        </div>
+                        <button type="submit" class="button button-primary full-width">Agendar por WhatsApp</button>
+                        <p class="form-note">Al enviar, se abrirá WhatsApp con tu consulta lista para enviar.</p>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <section class="map-section" aria-label="Ubicación">
+            <div class="map-container" id="map-wrap"></div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <strong data-config="businessName">Zapatería Piel Suave</strong>
+                <p data-config="footerText">Calidad y confort en cada paso.</p>
+                <div class="footer-social" id="social-links"></div>
+            </div>
+            <div class="footer-links">
+                <h3>Enlaces</h3>
+                <nav aria-label="Enlaces del pie de página">
+                    <a href="#inicio">Inicio</a>
+                    <a href="#productos">Productos</a>
+                    <a href="#nosotros">Nosotros</a>
+                    <a href="#contacto">Consulta</a>
+                </nav>
+            </div>
+            <div class="footer-schedule">
+                <h3>Horarios</h3>
+                <ul id="schedule-list"></ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; <span id="current-year"></span> Zapatería Piel Suave. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <noscript>
+        <p style="padding: 16px; text-align: center; background: #fdfaf0; border-top: 1px solid #e8ded0;">
+            Activa JavaScript para ver el catálogo, las categorías y el formulario de consulta.
+        </p>
+    </noscript>
+
+    <script src="config/site-config.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/catalog.js"></script>
+    <script src="js/contact.js"></script>
+</body>
+</html>
