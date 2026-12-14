@@ -3,6 +3,16 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_PE">
+    <meta property="og:url" content="https://demo-zapateria.sumaqcode-8e8.workers.dev/">
+    <meta property="og:title" content="Zapatería Piel Suave | Calzado de calidad">
+    <meta property="og:description" content="Zapatería Piel Suave: calidad y confort para tus pies. Zapatillas, calzado formal e infantil en Arequipa.">
+    <meta property="og:image" content="https://demo-zapateria.sumaqcode-8e8.workers.dev/assets/og-share.jpg">
+    <meta property="og:image:width" content="640">
+    <meta property="og:image:height" content="400">
+    <meta name="twitter:card" content="summary_large_image">
     <meta name="description" content="Zapatería Piel Suave: calidad y confort para tus pies. Zapatillas, calzado formal e infantil en Arequipa.">
     <meta name="theme-color" content="#8b4513">
     <title>Zapatería Piel Suave | Calzado de calidad</title>
@@ -10,6 +20,8 @@
     <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/ubicacion.css">
+    <style>.demo-credit{opacity:.85}.demo-credit a{text-decoration:underline;text-underline-offset:2px}</style>
 </head>
 <body>
     <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -33,7 +45,7 @@
                 <a href="#productos">Productos</a>
                 <a href="#nosotros">Nosotros</a>
                 <a href="#contacto">Consulta</a>
-                <a class="nav-cta" data-whatsapp="order" href="#">Consultar talla</a>
+                <a class="nav-cta" data-whatsapp="order" href="https://wa.me/51945625991" target="_blank" rel="noopener">Consultar talla</a>
             </nav>
         </div>
     </header>
@@ -47,7 +59,7 @@
                     <p class="hero-copy">Zapatillas, calzado formal e infantil. En nuestra zapatería encontrarás calidad, confort y los mejores precios para toda la familia.</p>
                     <div class="hero-actions">
                         <a href="#productos" class="button button-primary">Ver productos</a>
-                        <a href="#" class="button button-outline" data-whatsapp="general">Consulta rápida</a>
+                        <a href="https://wa.me/51945625991" target="_blank" rel="noopener" class="button button-outline" data-whatsapp="general">Consulta rápida</a>
                     </div>
                 </div>
                 <div class="hero-image">
@@ -172,8 +184,24 @@
             </div>
         </section>
 
-        <section class="map-section" aria-label="Ubicación">
-            <div class="map-container" id="map-wrap"></div>
+        <section class="loc-section" id="ubicacion" aria-labelledby="ubicacion-title">
+            <div class="container loc-grid">
+                <div class="loc-info">
+                    <p class="eyebrow">Cómo llegar</p>
+                    <h2 id="ubicacion-title">Pruébatelos en la tienda</h2>
+                    <p class="loc-lead">Encuentra tu talla y tu modelo con la asesoría de nuestro equipo.</p>
+                    <ul class="loc-list">
+                        <li><span class="loc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><strong>Dirección</strong><span data-config="address">Av. Ejército 101, Arequipa</span></div></li>
+                        <li><span class="loc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><strong>Horario</strong><span data-config="scheduleSummary">Lun - Sáb: 9 AM - 8 PM</span></div></li>
+                        <li><span class="loc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></svg></span><div><strong>Antes de venir</strong><span>Te separamos el modelo y la talla por WhatsApp</span></div></li>
+                    </ul>
+                    <div class="loc-actions">
+                        <a class="button button-primary" data-map-link href="https://www.google.com/maps/search/?api=1&amp;query=Av.+Ej%C3%A9rcito+101%2C+Arequipa%2C+Per%C3%BA" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
+                        <a class="button button-outline" href="https://wa.me/51945625991?text=Hola%2C%20quiero%20saber%20c%C3%B3mo%20llegar%20a%20Zapater%C3%ADa%20Piel%20Suave" target="_blank" rel="noopener noreferrer">Escríbenos</a>
+                    </div>
+                </div>
+                <div class="loc-map" id="map-wrap"></div>
+            </div>
         </section>
     </main>
 
@@ -200,7 +228,8 @@
         </div>
         <div class="footer-bottom">
             <div class="container">
-                <p>&copy; <span id="current-year"></span> Zapatería Piel Suave. Todos los derechos reservados.</p>
+                <p>&copy; <span id="current-year"></span> Zapatería Piel Suave. Negocio ficticio de demostración.</p>
+                <p class="demo-credit">Demo creada por <a href="https://sumaqcodestudio.com/" target="_blank" rel="noopener">SumaqCodeStudio</a> · ¿Quieres una así? <a href="https://wa.me/51945625991?text=Hola%2C%20vi%20la%20demo%20de%20zapater%C3%ADa%20y%20quiero%20una%20web%20as%C3%AD" target="_blank" rel="noopener">Escríbenos</a></p>
             </div>
         </div>
     </footer>

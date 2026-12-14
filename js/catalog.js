@@ -99,7 +99,7 @@ function renderProducts(config, filter) {
                     <p class="product-desc">${escapeHtml(product.description)}</p>
                     <div class="product-footer">
                         <span class="product-price">${price}</span>
-                        <a href="#" class="btn-buy-ws"
+                        <a href="https://wa.me/51945625991" target="_blank" rel="noopener" class="btn-buy-ws"
                            data-whatsapp="product"
                            data-product="${escapeHtml(product.name)}"
                            aria-label="Consultar ${escapeHtml(product.name)} por WhatsApp">WhatsApp</a>
@@ -152,7 +152,7 @@ function renderPromotions(config) {
                 <h3>${escapeHtml(promotion.title)}</h3>
                 <p>${escapeHtml(promotion.description)}</p>
                 ${promotion.validUntil ? `<p class="promo-valid">${escapeHtml(promotion.validUntil)}</p>` : ''}
-                <a href="#" class="button button-primary" data-whatsapp="promo">Aprovechar oferta</a>
+                <a href="https://wa.me/51945625991" target="_blank" rel="noopener" class="button button-primary" data-whatsapp="promo">Aprovechar oferta</a>
             </div>
         </article>
     `).join('');

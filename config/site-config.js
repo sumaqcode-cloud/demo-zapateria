@@ -20,10 +20,10 @@ window.siteConfig = {
     heroImageAlt: 'Colección de zapatillas en exhibición en Zapatería Piel Suave',
     aboutImage: 'assets/images/about/taller.jpg',
     aboutImageAlt: 'Artesano trabajando el cuero en el taller de Zapatería Piel Suave',
-    mapImage: 'assets/images/map.svg',
+    mapEmbedUrl: 'https://maps.google.com/maps?q=Av.%20Ej%C3%A9rcito%20101%2C%20Arequipa%2C%20Per%C3%BA&t=&z=16&ie=UTF8&iwloc=&output=embed',
 
     // El mapa se muestra localmente; este enlace solo se abre si el usuario lo pulsa
-    mapLink: 'https://www.google.com/maps/search/?api=1&query=Av.%20Ej%C3%A9rcito%20101%2C%20Arequipa%2C%20Per%C3%BA',
+    mapLink: 'https://www.google.com/maps/search/?api=1&query=Av.+Ej%C3%A9rcito+101%2C+Arequipa%2C+Per%C3%BA',
 
     // Horarios
     schedule: [

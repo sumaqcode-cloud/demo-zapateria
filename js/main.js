@@ -71,26 +71,10 @@ function loadConfig(config) {
         });
     }
 
-    // Mapa local (sin iframes ni servicios externos)
+    // Mapa de Google (sin API key)
     const mapWrap = document.getElementById('map-wrap');
-    if (mapWrap) {
-        const mapLink = config.mapLink || '#';
-        mapWrap.innerHTML = `
-            <div class="map-card">
-                <div class="map-visual">
-                    <img src="${escapeHtml(config.mapImage || 'assets/images/map.svg')}"
-                         alt="Mapa de ubicación de ${escapeHtml(config.businessName || 'la zapatería')}" loading="lazy">
-                </div>
-                <div class="map-info">
-                    <p class="eyebrow">Visítanos</p>
-                    <h3>${escapeHtml(config.businessName || 'Nuestra tienda')}</h3>
-                    <p>${escapeHtml(config.address || '')}</p>
-                    <p class="map-schedule">${escapeHtml(config.scheduleSummary || '')}</p>
-                    <a class="button button-primary" href="${escapeHtml(mapLink)}"
-                       target="_blank" rel="noopener noreferrer">Cómo llegar</a>
-                </div>
-            </div>
-        `;
+    if (mapWrap && config.mapEmbedUrl) {
+        mapWrap.innerHTML = `<iframe src="${escapeHtml(config.mapEmbedUrl)}" title="Ubicación de ${escapeHtml(config.businessName || 'la zapatería')} en el mapa" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>`;
     }
 }
 
