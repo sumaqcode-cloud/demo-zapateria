@@ -16,7 +16,7 @@ window.siteConfig = {
     city: 'Arequipa, Perú',
 
     // Imágenes principales (reemplázalas por tus propias fotos cuando quieras)
-    heroImage: 'assets/images/hero/hero.jpg',
+    heroImage: 'assets/images/hero/zapatilla-piedras.webp',
     heroImageAlt: 'Colección de zapatillas en exhibición en Zapatería Piel Suave',
     aboutImage: 'assets/images/about/taller.jpg',
     aboutImageAlt: 'Artesano trabajando el cuero en el taller de Zapatería Piel Suave',

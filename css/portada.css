@@ -1,0 +1,64 @@
+/* Portada: una sola zapatilla sobre fondo naranja, como aviso de vitrina */
+:root {
+    --zap-naranja: #c3600f;
+    --zap-crema: #fff4e8;
+    --font-heading: 'Bricolage Grotesque', 'Segoe UI', sans-serif;
+}
+h1, h2, h3 { font-family: var(--font-heading); letter-spacing: -.02em; }
+h1 em, h2 em { font-style: normal; color: inherit; }
+
+.hero {
+    position: relative;
+    padding: 0;
+    min-height: min(calc(100svh - 76px), 820px);
+    background: linear-gradient(180deg, #c9631f 0%, #c45801 55%, #c95d05 100%);
+    color: var(--zap-crema);
+    overflow: hidden;
+    display: flex;
+}
+.hero-bg { position: absolute; right: 0; bottom: 0; width: min(78%, 1400px); -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 14%), linear-gradient(180deg, transparent 0, #000 14%); -webkit-mask-composite: source-in; mask-image: linear-gradient(90deg, transparent 0, #000 14%), linear-gradient(180deg, transparent 0, #000 14%); mask-composite: intersect; }
+.hero-bg img { width: 100%; height: auto; display: block; }
+.hero-inner { position: relative; width: 100%; display: flex; flex-direction: column; justify-content: center; padding-top: 48px; padding-bottom: 48px; }
+.hero .hero-content { max-width: 520px; }
+.hero h1 {
+    font-size: clamp(3.2rem, 6vw, 5.6rem);
+    font-weight: 800;
+    line-height: .9;
+    letter-spacing: -.045em;
+    color: #fff;
+    margin: 0 0 18px;
+    font-variation-settings: "opsz" 96;
+}
+.hero .hero-copy { color: var(--zap-crema); font-size: 1.05rem; max-width: 44ch; margin-bottom: 24px; }
+.hero .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.zap-btn { background: #fff; color: #7a3400; border: 2px solid #fff; border-radius: 999px; }
+.zap-btn:hover { background: var(--zap-crema); }
+.zap-btn-line { background: transparent; color: #fff; border: 2px solid rgba(255, 255, 255, .8); border-radius: 999px; }
+.zap-btn-line:hover { background: #fff; color: #7a3400; }
+
+.zap-precio {
+    position: absolute;
+    right: 12%;
+    top: 12%;
+    display: grid;
+    justify-items: end;
+    color: #fff;
+    line-height: 1;
+    margin: 0;
+}
+.zap-precio span { font-size: .95rem; opacity: .9; margin-bottom: 6px; }
+.zap-precio b { font-family: var(--font-heading); font-size: 3rem; font-weight: 800; letter-spacing: -.03em; }
+
+/* Franja de datos en naranja oscuro */
+.quick-info { background: #8a3f05; }
+
+@media (max-width: 760px) {
+    .hero { display: block; min-height: 0; }
+    .hero-bg { position: relative; display: block; width: 100%; -webkit-mask-image: none; mask-image: none; }
+    .hero-bg img { height: auto; aspect-ratio: 1000 / 782; }
+    .hero-inner { padding: 10px 20px 44px; }
+    .zap-precio { top: -92px; left: 20px; right: auto; justify-items: start; }
+    .zap-precio span { font-size: .8rem; max-width: 130px; }
+    .zap-precio b { font-size: 2.2rem; }
+    .hero h1 { font-size: clamp(3rem, 15vw, 4.2rem); }
+}

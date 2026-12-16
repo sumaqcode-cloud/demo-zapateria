@@ -18,9 +18,13 @@
     <title>Zapatería Piel Suave | Calzado de calidad</title>
 
     <link rel="icon" type="image/svg+xml" href="assets/logo/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/responsive.css">
     <link rel="stylesheet" href="css/ubicacion.css">
+    <link rel="stylesheet" href="css/portada.css">
     <style>.demo-credit{opacity:.85}.demo-credit a{text-decoration:underline;text-underline-offset:2px}</style>
 </head>
 <body>
@@ -52,39 +56,35 @@
 
     <main id="contenido">
         <section class="hero">
-            <div class="container hero-grid">
+            <picture class="hero-bg">
+                <source media="(max-width: 760px)" srcset="assets/images/hero/zapatilla-piedras-900.webp">
+                <img src="assets/images/hero/zapatilla-piedras.webp" alt="Zapatilla de cuero blanco y beige apoyada sobre dos piedras" width="2000" height="1182" fetchpriority="high">
+            </picture>
+            <div class="container hero-inner">
                 <div class="hero-content">
-                    <p class="eyebrow">Calzado para cada paso</p>
-                    <h1>Encuentra el calzado perfecto para <em>tu estilo.</em></h1>
-                    <p class="hero-copy">Zapatillas, calzado formal e infantil. En nuestra zapatería encontrarás calidad, confort y los mejores precios para toda la familia.</p>
+                    <h1>Pisa cómodo todo el día.</h1>
+                    <p class="hero-copy">Zapatillas, calzado formal y de niños en la Av. Ejército. Te ayudamos con la talla para que no tengas que volver a cambiarlo.</p>
                     <div class="hero-actions">
-                        <a href="#productos" class="button button-primary">Ver productos</a>
-                        <a href="https://wa.me/51945625991" target="_blank" rel="noopener" class="button button-outline" data-whatsapp="general">Consulta rápida</a>
+                        <a href="#productos" class="button zap-btn">Ver modelos</a>
+                        <a href="https://wa.me/51945625991" target="_blank" rel="noopener" class="button zap-btn-line" data-whatsapp="general">Preguntar por mi talla</a>
                     </div>
                 </div>
-                <div class="hero-image">
-                    <img src="assets/images/hero/hero.jpg" alt="Colección de zapatillas en exhibición en Zapatería Piel Suave"
-                         width="1600" height="1067" data-image="heroImage" data-image-alt="heroImageAlt">
-                </div>
+                <p class="zap-precio"><span>Sneakers urbanos de cuero</span><b>S/ 220</b></p>
             </div>
         </section>
 
         <section class="quick-info" aria-label="Información rápida">
             <div class="container quick-grid">
                 <div class="info-item">
-                    <span class="info-icon" aria-hidden="true">👟</span>
                     <div><small>Variedad</small><strong>Más de 50 modelos</strong></div>
                 </div>
                 <div class="info-item">
-                    <span class="info-icon" aria-hidden="true">🕒</span>
                     <div><small>Horario</small><strong data-config="scheduleSummary">Lun - Sáb: 9 AM - 8 PM</strong></div>
                 </div>
                 <a href="tel:+51945625991" class="info-item" data-phone-link>
-                    <span class="info-icon" aria-hidden="true">📞</span>
                     <div><small>Llámanos</small><strong data-config="phoneDisplay">+51 945 625 991</strong></div>
                 </a>
                 <div class="info-item">
-                    <span class="info-icon" aria-hidden="true">📍</span>
                     <div><small>Ubicación</small><strong data-config="address">Av. Ejército 101</strong></div>
                 </div>
             </div>
@@ -229,7 +229,7 @@
         <div class="footer-bottom">
             <div class="container">
                 <p>&copy; <span id="current-year"></span> Zapatería Piel Suave. Negocio ficticio de demostración.</p>
-                <p class="demo-credit">Demo creada por <a href="https://sumaqcodestudio.com/" target="_blank" rel="noopener">SumaqCodeStudio</a> · ¿Quieres una así? <a href="https://wa.me/51945625991?text=Hola%2C%20vi%20la%20demo%20de%20zapater%C3%ADa%20y%20quiero%20una%20web%20as%C3%AD" target="_blank" rel="noopener">Escríbenos</a></p>
+                <p class="demo-credit">Demo creada por <a href="https://sumaqcodestudio.com/" target="_blank" rel="noopener">SumaqCodeStudio</a> · ¿Quieres una así? <a href="https://wa.me/51945625991?text=Hola%2C%20vi%20la%20demo%20de%20zapater%C3%ADa%20y%20quiero%20una%20web%20as%C3%AD" target="_blank" rel="noopener">Escríbenos</a> · <a href="creditos.html">Créditos fotográficos</a></p>
             </div>
         </div>
     </footer>
